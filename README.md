@@ -5,6 +5,7 @@
 | תיקייה | קישור |
 |---|---|
 | `teachers/` | https://megiddo-teachers.github.io/teachers/ |
+| `hachvana/` | https://megiddo-teachers.github.io/hachvana/ |
 
 ## אתר חדש
 1. מעתיקים את `_template/` לתיקייה חדשה עם שם קצר באנגלית (למשל `hanukka-party/`).
