@@ -195,7 +195,8 @@ footer{padding:28px max(5vw,16px);font-size:14px;color:var(--mute)}
    <li>פתיחת מגמה תלויה במספר נרשמים, לא כל המגמות בהכרח ייפתחו. ישנן מגמות עם תנאי סף ו/או ראיון קבלה.</li>
    <li>יש לקחת בחשבון שלא כל בחירה תתקבל, ישנם שיקולים/אילוצים נוספים.</li>
    <li>במגמת הנדסת תוכנה/מערכות/עיצוב/חנ"ג יתקיימו לימודים גם בשעות אחר הצהריים.</li>
-   <li>הלימוד במגמות כרוך בתוספת תשלום של שכר לימוד נוסף, על פי נהלי חוזר מנכ"ל. העלות השנתית מופיעה בכרטיס של כל מגמה.</li>
+   <li>הלימוד במגמות כרוך בתוספת תשלום של שכר לימוד נוסף, על פי נהלי חוזר מנכ"ל.</li>
+   <li>גובה התשלום למגמה נע בין 350-650 שקלים לשנה, תלוי מגמה.</li>
    <li>ייתכנו שינויים בתשלומי המגמות בשנת הלימודים תשפ"ח, עדכון יימסר בקיץ 2027.</li>
   </ul>
   <div class="filters" role="group" aria-label="סינון">
@@ -352,10 +353,9 @@ const CL={A:"אשכול א'",B:"אשכול ב'",C:"אשכול ג'"};
 let fc='all', ft='all';
 
 function card(m){
- const cost=m.cost?m.cost+' ₪ לשנה':m.costT;
  return `<article class="m" id="m-${m.id}">
   <div class="top"><div><h3>${esc(m.n)}</h3>${m.sub?`<div class="sub">${esc(m.sub)}</div>`:''}</div></div>
-  <div class="facts"><span><span class="dot" style="background:var(--${m.c})"></span> ${CL[m.c]}</span><span>${m.u} יח"ל</span><span>${esc(cost)}</span>${m.pm?'<span>גם אחה"צ</span>':''}</div>
+  <div class="facts"><span><span class="dot" style="background:var(--${m.c})"></span> ${CL[m.c]}</span><span>${m.u} יח"ל</span>${m.pm?'<span>גם אחה"צ</span>':''}</div>
   <p style="margin:0">${esc(m.about)}</p>
   <details><summary>לפרטים מלאים</summary><div class="body">
    ${(FULL[m.id]||[]).map(([k,t])=>k==='h'?`<h4>${esc(t)}</h4>`:k==='a'?`<p><a href="${LINK}" target="_blank" rel="noopener">${esc(t)}</a></p>`:`<p>${esc(t)}</p>`).join('')}
@@ -382,7 +382,7 @@ function toast(t){const el=$('toast');el.textContent=t;el.classList.add('on');cl
 $('faqs').innerHTML=FAQ.map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
 
 
-addEventListener('claude:export',e=>e.detail.setRows('#grid',M.map(m=>({'מגמה':m.n,'אשכול':CL[m.c],'יח"ל':m.u,'עלות':m.cost?m.cost+' ₪':m.costT,'תנאי קבלה':m.req.join('; '),'מבנה':m.units.join('; '),'הסבר מלא':(FULL[m.id]||[]).map(x=>x[1]).join('\n')}))));
+addEventListener('claude:export',e=>e.detail.setRows('#grid',M.map(m=>({'מגמה':m.n,'אשכול':CL[m.c],'יח"ל':m.u,'תנאי קבלה':m.req.join('; '),'מבנה':m.units.join('; '),'הסבר מלא':(FULL[m.id]||[]).map(x=>x[1]).join('\n')}))));
 drawGrid();
 }
 </script>
