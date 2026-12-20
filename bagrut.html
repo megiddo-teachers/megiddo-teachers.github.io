@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>היערכות לבגרויות תשפ"ז - תיכון מגידו</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#edf1ef,#141a1a);--panel:light-dark(#fff,#1c2423);--ink:light-dark(#141210,#f1ede7);--mute:light-dark(#55625f,#9fb0ac);--line:light-dark(#cdd7d3,#2f3a39);--acc:#4a7f86;--acc2:light-dark(#dde9ea,#1f3335);--ok:light-dark(#1d6b3a,#6fcf8f);--okbg:light-dark(#dff1e5,#16301f);--dark:light-dark(#2c4245,#0f1617)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Heebo,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.1;margin:0 0 .5em}h2{font-size:clamp(26px,4vw,36px);font-weight:800}h3{font-size:19px;font-weight:700}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}section{padding:44px 0;border-top:1px solid var(--line)}
+button,select,input{font:inherit;font-size:16px;color:inherit}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+pre,.scroll{overflow-x:auto}html{scroll-padding-top:72px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px}
+@media(max-width:700px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.5em;white-space:normal;color:var(--mute);font-weight:500}.stack td:empty{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+.top{background:var(--dark);color:#f1ede7;position:sticky;top:0;z-index:5}
+.top .wrap{display:flex;align-items:center;gap:18px;min-height:58px;flex-wrap:wrap}
+.top b{font-weight:800;font-size:17px}.top b span{color:#bfe0e2}
+.nav{display:flex;gap:4px;overflow-x:auto;margin-inline-start:auto}
+.nav a{flex:none;color:#d8d1c8;text-decoration:none;padding:10px 12px;border-radius:6px;font-size:15px}
+.nav a:hover{background:#3c5659;color:#fff}
+@media(max-width:900px){.top .wrap{gap:0 12px;padding-top:6px}.nav{margin-inline-start:0;width:100%}.nav a{padding:8px 10px;font-size:14px}html{scroll-padding-top:104px}}
+.nav a.on{background:#bfe0e2;color:#1e3437;font-weight:700}
+.totop{position:fixed;bottom:18px;inset-inline-start:18px;z-index:6;width:48px;height:48px;border-radius:50%;border:0;background:var(--acc);color:#fff;font-size:22px;cursor:pointer;box-shadow:0 3px 10px #0003;opacity:0;pointer-events:none;transition:opacity .2s}
+.totop.show{opacity:1;pointer-events:auto}
+</style>
+<span id="top"></span><header class="top"><div class="wrap">
+<b>תיכון מגידו · <span>בגרויות תשפ"ז</span></b>
+<nav class="nav" aria-label="ניווט">
+<a href="#top">ראש הדף</a><a href="#board">לוח בחינות</a><a href="#guide">בחינות בעל פה</a><a href="#finder">מאתר מסלול</a><a href="#prep">היערכות</a><a href="#conduct">ניהול הבחינה</a><a href="#checklist">רשימת תיוג</a>
+</nav></div></header>
+
+<style>
+.hero{background:var(--acc);color:#fff;padding:40px 0 34px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:end}
+.hero h1{font-size:clamp(34px,5.4vw,52px);font-weight:800;line-height:1.05;margin:0 0 12px}
+.hero p{margin:0;max-width:60ch;font-size:17px;color:#e6f2f2}
+.next{background:#fff;color:#141210;border-radius:12px;padding:20px}
+.next small{display:block;color:#2c5a60;font-weight:700;font-size:14px}
+.next strong{display:block;font-size:clamp(28px,4vw,40px);line-height:1.1;margin:4px 0}
+.next .d{font-size:15px;color:#5c5650}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:#ffffff40;margin-top:26px;border-radius:10px;overflow:hidden}
+.figs div{background:var(--acc);padding:12px 14px}.figs b{display:block;font-size:30px;line-height:1.1}.figs span{font-size:14px;color:#dcecec}
+@media(max-width:800px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<div class="hero"><div class="wrap">
+<div>
+<h1>היערכות לתקופת הבגרויות<br>חורף וקיץ תשפ"ז</h1>
+<p>לוח הבחינות של בית הספר עם מעקב היערכות לכל בחינה, לצד מדריך מלא לבחינות בגרות בעל פה: זכאות, מסלול, היערכות, ניהול הבחינה והערכה.</p>
+<div class="figs" id="figs"></div>
+</div>
+<div class="next" id="next" aria-live="polite"></div>
+</div></div>
+
+<style>
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin:18px 0}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--panel)}
+.seg button{border:0;background:none;padding:0 16px;min-height:44px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:700}
+.bar label{display:grid;font-size:13px;color:var(--mute);gap:2px}
+.bar select,.bar input{min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--panel);padding:0 10px}
+.bar input{width:200px}
+table.ex{width:100%;border-collapse:separate;border-spacing:0;background:var(--panel);border:1px solid var(--line);border-radius:10px}
+.ex th{background:var(--dark);color:#f1ede7;font-weight:500;font-size:14px;text-align:start;padding:10px 8px;vertical-align:bottom;position:sticky;top:var(--hh,58px);z-index:3;box-shadow:0 2px 0 var(--line)}
+.ex th:first-child{border-start-start-radius:10px}.ex th:last-child{border-start-end-radius:10px}
+.ex td{padding:10px 8px;border-top:1px solid var(--line);vertical-align:top;font-size:15px}
+.ex tr.sep td{background:var(--acc2);font-weight:800;font-size:17px;color:var(--acc)}
+.ex .subj{font-weight:700}.ex .note{display:block;font-size:13px;color:var(--mute);font-weight:400}
+.ex .past{opacity:.55}
+.when{font-weight:700;white-space:nowrap}.when span{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+.st{display:flex;flex-wrap:wrap;gap:4px;max-width:330px}
+.st button{border:1px solid var(--line);background:none;border-radius:999px;padding:0 10px;min-height:34px;font-size:13px;cursor:pointer}
+.st button[aria-pressed=true]{background:var(--okbg);border-color:var(--ok);color:var(--ok);font-weight:700}
+.st button[aria-pressed=true]::before{content:"✓ "}
+.prog{height:6px;background:var(--line);border-radius:3px;margin-top:6px;max-width:330px}.prog i{display:block;height:100%;background:var(--ok);border-radius:3px}
+.mini{font-size:13px;color:var(--mute);margin:10px 0 0}
+#boardBox{margin-top:18px}
+#boardBox summary{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;cursor:pointer;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 16px;min-height:56px}
+#boardBox summary::-webkit-details-marker{display:none}
+#boardBox .sw{background:var(--acc);color:#fff;font-weight:700;border-radius:8px;padding:8px 16px}
+#boardBox .sw::after{content:" ▾"}#boardBox[open] .sw::after{content:" ▴"}
+#sumTxt{color:var(--mute);font-size:15px}
+.tot{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:14px;font-size:15px}.tot b{font-size:20px}
+</style>
+<section id="board"><div class="wrap">
+<h2>לוח בחינות ומעקב היערכות</h2>
+<p style="max-width:70ch;margin:0;color:var(--mute)">לכל בחינה אפשר לסמן מה כבר טופל: שיבוץ חדרים, מחשבים, בוחנים, משגיחים ואישור סופי. הסימונים נשמרים בדפדפן של המכשיר שבו סימנתם.</p>
+<details id="boardBox">
+<summary><span class="sw">הצגת לוח הבחינות</span><span id="sumTxt"></span></summary>
+<div class="bar">
+<div class="seg" role="group" aria-label="מועד" id="seasons"></div>
+<label>שכבה<select id="fGrade"><option value="">הכול</option><option>י</option><option>יא</option><option>יב</option></select></label>
+<label>בניין<select id="fBld"><option value="">הכול</option><option>שפות</option><option>מדעים</option><option>כבוד האדם</option></select></label>
+<label>חיפוש מקצוע<input id="fQ" type="search" placeholder="למשל: אנגלית"></label>
+<label>הצגה<select id="fShow"><option value="">כל הבחינות</option><option value="open">רק בחינות שלא אושרו</option><option value="future">רק בחינות שעוד לא התקיימו</option></select></label>
+</div>
+<table class="ex stack" id="ex">
+<thead><tr><th>שכבה</th><th>מקצוע</th><th>תאריך</th><th>תלמידים</th><th>במחשבים</th><th>חדרי מחשבים</th><th>נבחנים בע"פ</th><th>חדרים בע"פ</th><th>בניין</th><th>סטטוס היערכות</th></tr></thead>
+<tbody id="exBody"></tbody>
+</table>
+<div class="tot" id="tot"></div>
+<p class="mini">שימו לב: בטבלת המקור תאריך המתמטיקה בחורף נכתב 12/1/2026, וכאן הוא מוצג כ־12/1/2027 (מועד חורף תשפ"ז). גם היסטוריה חנ"מ (1/2) מוצגת כ־1/2/2027.</p>
+<p class="mini"><button id="resetSt" style="border:1px solid var(--line);background:var(--panel);border-radius:8px;min-height:40px;padding:0 14px;cursor:pointer">איפוס כל סימוני הסטטוס</button></p>
+</details>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+.steps .card b{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--acc);color:#fff;font-weight:800;margin-bottom:8px}
+.steps ul,.cols ul{margin:0;padding-inline-start:20px}.steps li,.cols li{margin:4px 0}
+.callout{border-inline-start:5px solid var(--acc);background:var(--panel);padding:14px 16px;border-radius:6px;margin-top:16px}
+@media(max-width:800px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="guide"><div class="wrap">
+<h2>בחינות בגרות בעל פה: מה חשוב לדעת</h2>
+<p style="max-width:72ch;margin:0">מדריך לצוות החינוכי ולרכזי הבגרויות, על פי הנחיות אגף בכיר לבחינות מתאריך 26.11.2026. המסלול נקבע לפי שני גורמים: אוכלוסיית התלמיד והאם השאלון קיים באייטסט.</p>
+<div class="steps">
+<div class="card"><b>1</b><h3>בדיקת זכאות</h3><ul><li>לוודא שלתלמיד יש התאמה מאושרת של בחינה בעל פה.</li><li>לבדוק בנפרד אם אושרה הקראת שאלון. לא להניח שהיא כלולה.</li></ul></div>
+<div class="card"><b>2</b><h3>האם השאלון באייטסט?</h3><ul><li>המסלול תלוי באוכלוסייה ובקיום השאלון במערכת.</li><li>זכאות חנ"מ בשכבת י"ב כוללת הבהרה ייחודית (ראו בטבלה).</li></ul></div>
+<div class="card"><b>3</b><h3>תרגול והיערכות</h3><ul><li>בשאלון באייטסט, התלמיד חייב להתאמן בשימוש במערכת.</li><li>להכין ציוד, חדר וליווי לפי המסלול.</li></ul></div>
+</div>
+<div class="callout"><b>במהלך הבחינה:</b> הבוחן מקריא את השאלות ומאפשר לתלמיד לענות באופן עצמאי, תוך שמירה על ניטרליות מלאה.<br>
+<b>נקודות נוספות:</b> סעיף 2 בחוזר מאפשר אייטסט ללא מורה, בהערכה חיצונית בלבד; מקרים חריגים מועברים לוועדת חריגים. את המסלול המחייב יש לאמת מול הגורם המוסמך, ולא להסתמך על סיכום זה בלבד.</div>
+</div></section>
+
+<style>
+.finder{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:18px;margin-top:16px}
+.q{margin-bottom:14px}.q p{margin:0 0 6px;font-weight:700}
+.opts{display:flex;flex-wrap:wrap;gap:6px}
+.opts button{border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:0 14px;min-height:44px;cursor:pointer}
+.opts button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:700}
+.res{background:var(--dark);color:#f1ede7;border-radius:12px;padding:22px}
+.res h3{color:#a8d6d9;font-size:22px}.res dl{margin:0;display:grid;grid-template-columns:8em minmax(0,1fr);gap:8px 12px}.res dt{color:#b3aba2}.res dd{margin:0}
+.res .warn{margin-top:14px;padding-top:12px;border-top:1px solid #3f5759;font-size:15px;color:#e5ddd3}
+@media(max-width:800px){.finder{grid-template-columns:minmax(0,1fr)}.res dl{grid-template-columns:minmax(0,1fr)}.res dt{margin-top:6px}}
+</style>
+<section id="finder"><div class="wrap">
+<h2>מאתר מסלול בחינה</h2>
+<p style="margin:0;color:var(--mute)">בחרו אוכלוסייה, שכבה וקיום השאלון באייטסט, והמסלול יוצג מיד.</p>
+<div class="finder">
+<div class="card">
+<div class="q"><p>אוכלוסיית התלמיד</p><div class="opts" data-k="pop"><button data-v="ld">לקות למידה / קשב</button><button data-v="ol">עולה חדש</button><button data-v="med">התאמה רפואית</button><button data-v="sped">זכאות חינוך מיוחד</button></div></div>
+<div class="q"><p>שכבה</p><div class="opts" data-k="gr"><button data-v="10">י</button><button data-v="11">יא</button><button data-v="12">יב</button></div></div>
+<div class="q" style="margin:0"><p>השאלון קיים באייטסט?</p><div class="opts" data-k="it"><button data-v="y">כן</button><button data-v="n">לא</button></div></div>
+</div>
+<div class="res" id="res" aria-live="polite"></div>
+</div>
+</div></section>
+
+<style>
+table.cmp{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line)}
+.cmp th,.cmp td{padding:12px 10px;text-align:start;vertical-align:top;border-top:1px solid var(--line)}
+.cmp th{background:var(--acc2);font-size:14px}.cmp td:first-child{font-weight:700}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}
+@media(max-width:800px){.cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="compare"><div class="wrap">
+<h2>טבלת השוואה בין המסלולים</h2>
+<table class="cmp stack">
+<thead><tr><th>אוכלוסייה</th><th>שאלון באייטסט</th><th>שאלון שלא באייטסט</th><th>הערכה</th></tr></thead>
+<tbody>
+<tr><td>לקות למידה / קשב, עולים חדשים, התאמה רפואית</td><td>מענה עצמאי מוקלט במערכת, ללא מורה בוחן, בנוכחות משגיח חיצוני</td><td>מורה בוחן שאינו מלמד את התלמיד, ללא הקלטה</td><td>אייטסט: מעריך חיצוני. ללא אייטסט: הבוחן מדווח במערכת המשולבת</td></tr>
+<tr><td>זכאות חנ"מ, שכבות י–יא</td><td>מורה בוחן נוכח, הבחינה מוקלטת</td><td>מורה בוחן, ללא הקלטה</td><td>אייטסט: ממוצע בין ציון הבוחן לציון המעריך החיצוני. ללא אייטסט: הבוחן מדווח במערכת</td></tr>
+<tr><td>זכאות חנ"מ, שכבה יב</td><td>מורה בוחן, ללא הקלטה</td><td>מורה בוחן, ללא הקלטה</td><td>בשני המקרים: הבוחן מעריך ומדווח במערכת המשולבת</td></tr>
+</tbody></table>
+<div class="cols">
+<div class="card"><h3>הקראת שאלון: אישור נפרד</h3><ul><li>אישור לבחינה בעל פה אינו כולל אוטומטית הקראת שאלון.</li><li>באייטסט: תלמיד זכאי שומע את השאלון דרך המערכת.</li><li>שלא באייטסט: משגיח חיצוני מקריא בזמן ההכנה, לפי החוזר השנתי.</li></ul></div>
+<div class="card"><h3>הקראה / הקלדה / הכתבה בחנ"מ</h3><ul><li><b>י–יא, אייטסט:</b> התאמה דרך המערכת. בית הספר רשאי להפנות עד 20% מתלמידי החנ"מ בשכבה למשגיח חיצוני.</li><li><b>יב, אייטסט:</b> התאמה דרך המערכת. ניתן להפנות עד 30% מתלמידי החנ"מ בשכבה למשגיח חיצוני.</li><li><b>שלא באייטסט (כל השכבות):</b> משגיח חיצוני.</li></ul></div>
+</div>
+</div></section>
+
+<section id="prep"><div class="wrap">
+<h2>היערכות בית הספר</h2>
+<p style="margin:0;color:var(--mute)">בית הספר והמנהל אחראים לארגון התהליך ולמינוי הבוחנים.</p>
+<div class="cols">
+<div class="card"><h3>קריטריונים למורה בוחן</h3><ul><li>מלמד או לימד את המקצוע.</li><li>הגיש לבגרות במקצוע ובשאלון לפחות 4 פעמים ב־5 השנים האחרונות.</li><li>אינו מלמד את התלמיד בשנת הלימודים הנוכחית.</li><li>השתתף בהשתלמות הדרכה מקצועית ב־4 השנים האחרונות ומחזיק בתעודה.</li><li>בוחן עד 5 תלמידים לשאלון. חריגה באישור המפמ"ר.</li></ul></div>
+<div class="card"><h3>חדר וציוד</h3><ul><li>חדר שקט ומתאים.</li><li>לאייטסט: מחשב נייח או נייד עם התוכנה מותקנת, וחיבור אינטרנט קווי.</li><li>אין חובה בחדר מחשבים.</li></ul></div>
+<div class="card"><h3>תזמון וליווי</h3><ul><li>תיאום מועדי הבחינה.</li><li>תכנון המעבר מהכיתה הרגילה לחדר הבחינה בעל פה, בליווי משגיח.</li><li>לוודא שהבוחן מכיר את מבנה השאלון, משכו ואופן הדיווח.</li></ul></div>
+<div class="card"><h3>זמן הכנה ומשך הבחינה</h3><ul><li>התלמיד מקבל מחברת בחינה.</li><li>זמן ההכנה לא יעלה על מחצית משך הבחינה בכתב.</li><li>התלמיד נשאר בחדר בהשגחה מלאה, ללא יציאה עצמאית, ובסיום מלווה לחדר הבוחן.</li><li>התוכן זהה לבחינה בכתב; משך הבחינה בעל פה כ־30% ממשך הבחינה שנקבע לכלל התלמידים.</li></ul></div>
+</div>
+</div></section>
+
+<style>
+.do{border-top:5px solid var(--ok)}.dont{border-top:5px solid var(--acc)}
+</style>
+<section id="conduct"><div class="wrap">
+<h2>ניהול הבחינה: הבוחן נשאר ניטרלי</h2>
+<div class="cols">
+<div class="card do"><h3>מותר ונדרש</h3><ul><li>לפתוח בהרגעה ובעידוד.</li><li>לדבר בבהירות ובענייניות.</li><li>לחזור על שאלות, בלי הסבר ובלי פרשנות.</li><li>לצמצם הסחות דעת.</li><li>לשאול לפני הסיום אם התלמיד סיים.</li><li>תלמיד זכאי רשאי לבקש הקראה חוזרת, גם של חומר פתוח מותר.</li></ul></div>
+<div class="card dont"><h3>אסור</h3><ul><li>להסביר, לפרש או לתווך שאלות.</li><li>לרמוז או לתת עזרה כלשהי.</li><li>להתערב בבחירת שאלות או להציע החלפה.</li><li>להזכיר חומר שנלמד או לפרק שאלה לתתי־סעיפים שאינם במקור.</li><li>לתת משוב, מילולי או לא מילולי.</li></ul></div>
+<div class="card"><h3>הערכה</h3><ul><li><b>לקות / עולים / רפואי באייטסט:</b> ההקלטה עוברת למעריך חיצוני, וציונו הוא ציון הבחינה.</li><li><b>חנ"מ י–יא מוקלט:</b> ממוצע בין הבוחן למעריך החיצוני.</li><li><b>ללא הקלטה:</b> הבוחן מעריך לפי דרישות השאלון והמחוון ומדווח במערכת המשולבת דרך אתר או אפליקציית מרב.</li></ul></div>
+<div class="card"><h3>עצמאות ההערכה, ואנגלית</h3><ul><li>המעריך החיצוני אינו רואה את ציון הבוחן.</li><li>ההקלטות אינן משמשות להערכת עבודת הבוחן, ולא נעשה ניתוח השוואתי של פערי ציונים.</li><li><b>אנגלית (16582, 16471, 16381):</b> חלים כללי המענה בעל פה שפרסם הפיקוח על הוראת האנגלית.</li></ul></div>
+</div>
+</div></section>
+
+<style>
+.ck{display:grid;gap:8px;margin-top:14px}
+.ck label{display:flex;gap:12px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 14px;min-height:48px;cursor:pointer}
+.ck input{width:22px;height:22px;accent-color:var(--ok);flex:none}
+.ck input:checked+span{text-decoration:line-through;color:var(--mute)}
+.ckh{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.ckh strong{font-size:22px}
+.ckh button{border:1px solid var(--line);background:var(--panel);border-radius:8px;min-height:44px;padding:0 14px;cursor:pointer}
+</style>
+<section id="checklist"><div class="wrap">
+<h2>רשימת תיוג להכנה</h2>
+<div class="ckh"><strong id="ckc">0 מתוך 10</strong><button id="ckr">איפוס סימונים</button></div>
+<div class="prog" style="max-width:none;height:8px"><i id="ckb" style="width:0"></i></div>
+<div class="ck" id="ck"></div>
+</div></section>
+
+<style>
+footer{background:var(--dark);color:#cfc7bd;padding:26px 0;font-size:14px}
+</style>
+<button class="totop" id="totop" aria-label="חזרה לראש הדף">↑</button>
+<footer><div class="wrap">מבוסס על הנחיות אגף בכיר לבחינות מתאריך 26.11.2026. הדף הוא סיכום ואינו מחליף את החוזר המלא ואת הוראות אגף הבחינות. לוח הבחינות לפי נתוני תיכון מגידו, חורף וקיץ תשפ"ז.</div></footer>
+
+<script>
+{
+const KEY='megido-bagrut-status-v1',CK='megido-oral-checklist-v1';
+const load=k=>{try{return JSON.parse(localStorage.getItem(k))||{}}catch(e){return{}}};
+const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const TASKS=['חדרים','מחשבים','בוחנים','משגיחים','אישור סופי'];
+// [id, season, grade, subject, dates[], students, studentsNote, comp, compRooms, oral, oralRooms, building, note]
+const E=[
+['w1','w','יב','מתמטיקה',['2027-01-12'],72,'',31,2,'','','מדעים','31 תלמידים בשני חדרי מחשבים במלר"ת מדעים'],
+['w2','w','יא','היסטוריה חנ"מ',['2027-02-01'],10,'','','',10,5,'שפות','5 כיתות, בכל כיתה מחשב מחובר לאייטסט'],
+['w3','w','יב','ספרות',['2027-02-04'],163,'כל שכבת י"ב',24,2,13,6,'שפות (כל הבניין), כבוד האדם','6 חדרים בע"פ בלי מחשב'],
+['s1','s','','מקצועות הגבר',['2027-05-05'],'','','','','','','',''],
+['s2','s','יא','לשון',['2027-05-17'],171,'',24,2,'בוחן ניטרלי - 3',3,'שפות',''],
+['s3','s','יא','תנ"ך',['2027-05-20'],220,'כולל חנ"מ י"ב',33,2,22,6,'שפות','כולל מחשב בכל חדר בע"פ'],
+['s4','s','יא','מתמטיקה - שאלון 3 יח"ל',['2027-05-26'],104,'',38,2,'-','-','מדעים',''],
+['s5','s','יא','מתמטיקה 4 יח"ל',['2027-05-26'],66,'',5,1,'','','מדעים',''],
+['s6','s','יב','מתמטיקה 4 יח"ל',['2027-05-26'],85,'',4,1,'','','מדעים',''],
+['s7','s','יא','מתמטיקה 5 יח"ל',['2027-05-26'],40,'',3,1,'','','מדעים',''],
+['s8','s','יב','מתמטיקה 5 יח"ל',['2027-05-26'],22,'',2,1,'','','מדעים',''],
+['s9','s','יא','אנגלית 16381',['2027-05-31','2027-06-01'],'','','','','','','','כולל מחשבים בכל חדר בע"פ לשכבת י"א'],
+['s10','s','יא','אנגלית 16382',['2027-05-31','2027-06-01'],'','','','','','','','כולל מחשבים בכל חדר בע"פ לשכבת י"א'],
+['s11','s','יא+יב','אנגלית 16471',['2027-05-31','2027-06-01'],178,'',9,1,10,5,'','בע"פ: 2 מתוך 10 תלמידי י"א; 5 חדרי הבחנות, 2 מחשבים לתלמידי י"א'],
+['s12','s','יב','אנגלית 16582',['2027-05-31','2027-06-01'],130,'',4,1,7,3,'שפות',''],
+['s13','s','יב','דיפלומטיה',['2027-05-31'],8,'',8,1,'','','שפות',''],
+['s14','s','יא','היסטוריה',['2027-06-07'],201,'',32,2,4,2,'','2 חדרי הבחנות כולל 2 מחשבים'],
+['s15','s','','מקצועות הגבר',['2027-06-14'],'','','','','','','',''],
+['s16','s','י','תאוריה',['2027-06-15','2027-06-23'],205,'בשני תאריכים',205,'','','','שפות, כבוד האדם, מדעים',''],
+['s17','s','יב','אזרחות',['2027-06-24'],182,'',15,1,30,10,'שפות','כל בוחן 3 תלמידים; 10 חדרים בלי מחשבים']
+];
+const pd=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const today=()=>{const n=new Date();return new Date(n.getFullYear(),n.getMonth(),n.getDate())};
+const fmt=s=>{const d=pd(s);return d.getDate()+'.'+(d.getMonth()+1)+'.'+d.getFullYear()};
+const days=['ראשון','שני','שלישי','רביעי','חמישי','שישי','שבת'];
+const dname=s=>'יום '+days[pd(s).getDay()];
+const diff=s=>Math.round((pd(s)-today())/864e5);
+let st=load(KEY),season='all';
+const $=i=>document.getElementById(i);
+const num=v=>typeof v==='number'?v:0;
+
+// figures
+$('figs').innerHTML=[[E.filter(e=>e[1]=='w').length,'בחינות בחורף'],[E.filter(e=>e[1]=='s').length,'בחינות בקיץ'],[E.reduce((a,e)=>a+num(e[7]),0),'מקומות במחשבים'],[E.reduce((a,e)=>a+num(e[9]),0),'נבחנים בעל פה']].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
+
+function next(){
+  const up=E.flatMap(e=>e[4].map(d=>({e,d}))).filter(x=>diff(x.d)>=0).sort((a,b)=>pd(a.d)-pd(b.d));
+  if(!up.length){$('next').innerHTML='<small>הבחינה הקרובה</small><strong>כל הבחינות הסתיימו</strong>';return}
+  const {e,d}=up[0],n=diff(d);
+  $('next').innerHTML=`<small>הבחינה הקרובה</small><strong>${esc(e[3])}</strong><div class="d">${e[2]?'שכבה '+esc(e[2])+' · ':''}${dname(d)}, ${fmt(d)}</div><div style="font-size:22px;font-weight:800;color:#4a7f86;margin-top:8px">${n==0?'היום':n==1?'מחר':'בעוד '+n+' ימים'}</div>`;
+}
+
+$('seasons').innerHTML=[['all','הכול'],['w','חורף'],['s','קיץ']].map(([v,t])=>`<button data-v="${v}" aria-pressed="${v==season}">${t}</button>`).join('');
+$('seasons').onclick=ev=>{const b=ev.target.closest('button');if(!b)return;season=b.dataset.v;[...$('seasons').children].forEach(x=>x.setAttribute('aria-pressed',x==b));render()};
+
+function render(){
+  const g=$('fGrade').value,bl=$('fBld').value,q=$('fQ').value.trim(),sh=$('fShow').value;
+  const rows=E.filter(e=>(season=='all'||e[1]==season)&&(!g||e[2].split('+').includes(g))&&(!bl||e[11].includes(bl))&&(!q||e[3].includes(q))&&(sh!='open'||!(st[e[0]]||{})[4])&&(sh!='future'||e[4].some(d=>diff(d)>=0)));
+  let html='',cur='';
+  for(const e of rows){
+    if(season=='all'&&e[1]!=cur){cur=e[1];html+=`<tr class="sep"><td colspan="10">${cur=='w'?'חורף תשפ"ז':'קיץ תשפ"ז'}</td></tr>`}
+    const s=st[e[0]]||{},done=TASKS.filter((t,i)=>s[i]).length,past=e[4].every(d=>diff(d)<0);
+    html+=`<tr class="${past?'past':''}"><td>${esc(e[2]||'—')}</td><td class="subj">${esc(e[3])}${e[12]?`<span class="note">${esc(e[12])}</span>`:''}</td><td class="when">${e[4].map(d=>`${fmt(d)}<span>${dname(d)}</span>`).join('')}</td><td>${esc(e[5])}${e[6]?`<span class="note">${esc(e[6])}</span>`:''}</td><td>${esc(e[7])}</td><td>${esc(e[8])}</td><td>${esc(e[9])}</td><td>${esc(e[10])}</td><td>${esc(e[11])}</td><td><div class="st">${TASKS.map((t,i)=>`<button data-id="${e[0]}" data-i="${i}" aria-pressed="${!!s[i]}">${t}</button>`).join('')}</div><div class="prog" title="${done} מתוך 5"><i style="width:${done*20}%"></i></div></td></tr>`;
+  }
+  $('exBody').innerHTML=html||'<tr><td colspan="10">אין בחינות שמתאימות לסינון.</td></tr>';
+  const all=E.length,ok=E.filter(e=>(st[e[0]]||{})[4]).length,tasks=E.reduce((a,e)=>a+TASKS.filter((t,i)=>(st[e[0]]||{})[i]).length,0);
+  $('sumTxt').textContent=`${all} בחינות בחורף ובקיץ · ${ok} אושרו סופית · ${tasks} מתוך ${all*5} משימות הושלמו`;
+  $('tot').innerHTML=`<span>מוצגות <b>${rows.length}</b> בחינות</span><span>אושרו סופית <b>${ok}</b> מתוך ${all}</span><span>משימות שהושלמו <b>${tasks}</b> מתוך ${all*5}</span>`;
+}
+$('exBody').onclick=ev=>{const b=ev.target.closest('.st button');if(!b)return;const id=b.dataset.id,i=b.dataset.i;st[id]=st[id]||{};st[id][i]=!st[id][i];save(KEY,st);render()};
+['fGrade','fBld','fQ','fShow'].forEach(i=>$(i).addEventListener('input',render));
+$('resetSt').onclick=()=>{const b=$('resetSt');if(b.dataset.c){st={};save(KEY,st);render();b.textContent='איפוס כל סימוני הסטטוס';delete b.dataset.c}else{b.dataset.c=1;b.textContent='ללחוץ שוב לאישור האיפוס'}};
+
+// finder
+const sel={pop:'',gr:'',it:''};
+document.querySelectorAll('.opts').forEach(o=>o.onclick=ev=>{const b=ev.target.closest('button');if(!b)return;sel[o.dataset.k]=b.dataset.v;[...o.children].forEach(x=>x.setAttribute('aria-pressed',x==b));finder()});
+function finder(){
+  const r=$('res');
+  if(!sel.pop||!sel.gr||!sel.it){r.innerHTML='<h3>המסלול יופיע כאן</h3><p style="margin:0">חסרות עוד '+[sel.pop,sel.gr,sel.it].filter(x=>!x).length+' בחירות.</p>';return}
+  let t,who,rec,grade,extra='';
+  const it=sel.it=='y';
+  if(sel.pop!='sped'){
+    t=it?'מענה עצמאי באייטסט':'מורה בוחן, ללא הקלטה';
+    who=it?'אין מורה בוחן. משגיח חיצוני נוכח בחדר.':'מורה בוחן שאינו מלמד את התלמיד.';
+    rec=it?'מוקלט במערכת':'ללא הקלטה';
+    grade=it?'מעריך חיצוני. ציונו הוא ציון הבחינה.':'הבוחן מעריך לפי המחוון ומדווח במערכת המשולבת.';
+    if(it)extra='התלמיד חייב להתאמן בשימוש באייטסט לפני הבחינה. נדרש מחשב עם התוכנה וחיבור קווי.';
+  }else if(sel.gr!='12'){
+    t=it?'מורה בוחן + הקלטה באייטסט':'מורה בוחן, ללא הקלטה';
+    who='מורה בוחן נוכח.';rec=it?'מוקלט':'ללא הקלטה';
+    grade=it?'ממוצע בין ציון הבוחן לציון המעריך החיצוני.':'הבוחן מעריך ומדווח במערכת המשולבת.';
+    extra=it?'הקראה/הקלדה/הכתבה דרך המערכת. אפשר להפנות עד 20% מתלמידי החנ"מ בשכבה למשגיח חיצוני.':'הקראה/הקלדה/הכתבה: משגיח חיצוני.';
+  }else{
+    t='מורה בוחן, ללא הקלטה';who='מורה בוחן.';rec='ללא הקלטה';grade='הבוחן מעריך ומדווח במערכת המשולבת.';
+    extra=it?'הבהרה ייחודית לי"ב: גם כשהשאלון באייטסט, אין הקלטה. התאמות דרך המערכת; אפשר להפנות עד 30% מתלמידי החנ"מ בשכבה למשגיח חיצוני.':'הקראה/הקלדה/הכתבה: משגיח חיצוני.';
+  }
+  r.innerHTML=`<h3>${t}</h3><dl><dt>מי נמצא בחדר</dt><dd>${who}</dd><dt>הקלטה</dt><dd>${rec}</dd><dt>הערכה</dt><dd>${grade}</dd></dl><div class="warn">${extra?extra+'<br>':''}הקראת שאלון דורשת אישור נפרד. יש לאמת את המסלול מול הגורם המוסמך.</div>`;
+}
+finder();
+
+// checklist
+const CKI=['נבדקה זכאות להתאמת בחינה בעל פה','נבדקה בנפרד זכאות להקראת שאלון','נבדק אם השאלון קיים באייטסט','נקבע המסלול לפי אוכלוסייה ושכבה','התלמיד התאמן בשימוש באייטסט (אם רלוונטי)','מונה בוחן העומד בכל הקריטריונים (אם נדרש)','אומת שלבוחן יש תעודת השתלמות רלוונטית','הוכנו חדר שקט וציוד, כולל חיבור קווי לאייטסט','תואמו מועדי הבחינה והמעבר בליווי','הבוחן קיבל הנחיות על התנהלות, ניטרליות ואיסורים'];
+let ck=load(CK);
+function ckr(){
+  $('ck').innerHTML=CKI.map((t,i)=>`<label><input type="checkbox" data-i="${i}" ${ck[i]?'checked':''}><span>${t}</span></label>`).join('');
+  const n=CKI.filter((t,i)=>ck[i]).length;$('ckc').textContent=n+' מתוך '+CKI.length;$('ckb').style.width=n*10+'%';
+}
+$('ck').onchange=ev=>{ck[ev.target.dataset.i]=ev.target.checked;save(CK,ck);const n=CKI.filter((t,i)=>ck[i]).length;$('ckc').textContent=n+' מתוך '+CKI.length;$('ckb').style.width=n*10+'%'};
+$('ckr').onclick=()=>{ck={};save(CK,ck);ckr()};
+
+const box=$('boardBox'),sw=box.querySelector('.sw');
+box.addEventListener('toggle',()=>{sw.textContent=box.open?'הסתרת לוח הבחינות':'הצגת לוח הבחינות'});
+const openBoard=()=>{if(location.hash=='#board')box.open=true};
+addEventListener('hashchange',openBoard);openBoard();
+document.querySelectorAll('a[href="#board"]').forEach(a=>a.addEventListener('click',()=>{box.open=true}));
+$('totop').onclick=()=>scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+const links=[...document.querySelectorAll('.nav a')],secs=links.map(l=>document.querySelector(l.getAttribute('href'))).filter(Boolean);
+const nav=document.querySelector('.nav');let last=null,tick=false;
+const spy=()=>{tick=false;$('totop').classList.toggle('show',scrollY>500);let cur=null;for(const x of secs)if(x.getBoundingClientRect().top<140)cur=x;
+ if(cur===last)return;last=cur;let act=null;
+ links.forEach(l=>{const on=!!cur&&cur.id!='top'&&l.getAttribute('href')=='#'+cur.id;l.classList.toggle('on',on);if(on)act=l});
+ if(act&&nav.scrollWidth>nav.clientWidth){const n=nav.getBoundingClientRect(),r=act.getBoundingClientRect();if(r.left<n.left||r.right>n.right)nav.scrollLeft+=r.left<n.left?r.left-n.left-8:r.right-n.right+8}};
+addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(spy)}},{passive:true});spy();
+const hdr=document.querySelector('.top'),setH=()=>document.documentElement.style.setProperty('--hh',hdr.offsetHeight+'px');
+const hro=new ResizeObserver(setH);hro.observe(hdr);setH();
+next();render();ckr();
+}
+</script>
+</body>
+</html>
