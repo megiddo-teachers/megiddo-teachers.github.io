@@ -7,6 +7,8 @@
 | `teachers/` | https://megiddo-teachers.github.io/teachers/ |
 | `hachvana/` | https://megiddo-teachers.github.io/hachvana/ |
 | `megamot/` | https://megiddo-teachers.github.io/megamot/ |
+| `bagrut/` | https://megiddo-teachers.github.io/bagrut/ |
+| `haarachot/` | https://megiddo-teachers.github.io/haarachot/ |
 
 ## אתר חדש
 1. מעתיקים את `_template/` לתיקייה חדשה עם שם קצר באנגלית (למשל `hanukka-party/`).
