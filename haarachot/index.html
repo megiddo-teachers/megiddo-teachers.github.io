@@ -73,6 +73,45 @@
   #zoom.on{display:flex}
   #zoom img{max-width:100%;max-height:100%;background:#fff;border-radius:10px}
   .hint{font-size:13px;color:var(--muted);margin-top:2px}
+
+  /* countdown */
+  .count{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;margin-top:24px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;box-shadow:0 6px 20px rgba(45,51,64,.05)}
+  .count .lbl{font-weight:700;font-size:17px}
+  .count .lbl small{display:block;font-weight:400;color:var(--muted);font-size:14px}
+  .units{display:flex;gap:8px;direction:rtl}
+  .unit{min-width:64px;text-align:center;background:var(--rose-soft);border-radius:12px;padding:6px 8px}
+  .unit b{display:block;font-size:26px;font-weight:800;line-height:1.1;color:#8a4f4f;font-variant-numeric:tabular-nums}
+  .unit span{font-size:12px;color:var(--muted)}
+  .count.done .unit{background:var(--sage-soft)} .count.done .unit b{color:#4e7563}
+  .timeline li.past{opacity:.5}
+  .timeline li.now .tl-body{border:2px solid var(--sage);box-shadow:0 6px 18px rgba(127,160,143,.18)}
+  .timeline li.now .date{background:var(--sage);color:#fff;border-color:var(--sage)}
+  .timeline li.now .date span{color:#eef5f1}
+  .nowtag{display:inline-block;margin-inline-start:6px;font-size:12px;font-weight:700;background:var(--sage);color:#fff;border-radius:999px;padding:1px 9px}
+
+  /* checklist */
+  .progress{position:sticky;top:52px;z-index:4;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin-bottom:18px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  .ptrack{flex:1;min-width:160px;height:12px;background:var(--line);border-radius:999px;overflow:hidden}
+  .pfill{height:100%;width:0;background:linear-gradient(90deg,var(--sage),#9dbcab);border-radius:999px;transition:width .4s}
+  .ptext{font-weight:700;font-size:15px;white-space:nowrap}
+  .reset{font:inherit;font-size:14px;background:none;border:1px solid var(--line);border-radius:999px;padding:4px 12px;cursor:pointer;color:var(--muted)}
+  .reset:hover{border-color:var(--sage);color:var(--ink)}
+  .steps>li::before{display:none}
+  .tick{position:absolute;right:20px;top:18px;width:40px;height:40px;border-radius:50%;border:2px solid #cfe0d6;background:var(--sage-soft);color:#4e7563;font:800 19px "Heebo",Arial,sans-serif;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:.2s}
+  .tick:hover{border-color:var(--sage)}
+  .tick:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+  .steps>li.done{background:#f7faf8;border-color:#cfe0d6}
+  .steps>li.done .tick{background:var(--sage);border-color:var(--sage);color:#fff}
+  .steps>li.done>p{color:var(--muted)}
+  .tickhint{font-size:12px;color:var(--muted)}
+  .celebrate{display:none;background:var(--sage-soft);border-radius:var(--radius);padding:14px 18px;font-weight:700;color:#4e7563;margin-bottom:16px}
+  .celebrate.on{display:block}
+
+  @media (max-width:600px){
+    .unit{min-width:54px} .unit b{font-size:22px}
+    .progress{top:50px}
+    .tick{right:16px;top:14px;width:36px;height:36px;font-size:17px}
+  }
   /* steps */
   .start-note{background:var(--blue-soft);border-radius:var(--radius);padding:14px 18px;margin-bottom:22px;font-weight:500}
   .steps{list-style:none;margin:0;padding:0;counter-reset:s}
@@ -129,6 +168,14 @@
     <span class="eyebrow">סמסטר א' · תשפ"ז</span>
     <h1>כתיבת הערכות לתעודה</h1>
     <p class="lead">צוות יקר, ריכזנו כאן את לוח הזמנים, את הרכב התעודה ואת ההנחיות לכתיבת ההערכות במשוב.</p>
+    <div class="count" id="count" aria-live="polite">
+      <div class="lbl" id="countLbl">⏳ עד נעילת המשוב<small>יום ג' 12.01 בחצות</small></div>
+      <div class="units">
+        <div class="unit"><b id="cD">–</b><span>ימים</span></div>
+        <div class="unit"><b id="cH">–</b><span>שעות</span></div>
+        <div class="unit"><b id="cM">–</b><span>דקות</span></div>
+      </div>
+    </div>
   </div>
 </header>
 
@@ -148,28 +195,28 @@
 <section id="schedule">
   <h2>לוח הזמנים לכתיבת הערכות</h2>
   <ul class="timeline">
-    <li>
+    <li data-date="2026-12-31">
       <div class="date"><b>31.12</b><span>יום ה'</span></div>
       <div class="tl-body"><span class="who blue">מורים מקצועיים</span>
         <p>תחילת כתיבת הערכות. המשוב יהיה פתוח גם לכתיבת הערכות חינוכיות.</p></div>
     </li>
-    <li>
+    <li data-date="2027-01-12">
       <div class="date"><b>12.01</b><span>יום ג'</span></div>
       <div class="tl-body"><span class="who blue">מורים מקצועיים</span>
         <p>סיום כתיבת הערכות וקביעת ציון סופי.</p>
         <p class="lock">🔒 המשוב יינעל ביום ג' 12.01 בחצות.</p></div>
     </li>
-    <li>
+    <li data-date="2027-01-13">
       <div class="date"><b>13.01</b><span>יום ד'</span></div>
       <div class="tl-body"><span class="who sage">מחנכים</span>
         <p>בדיקת תעודות וכתיבת הערכות חינוכיות.</p></div>
     </li>
-    <li>
+    <li data-date="2027-01-18">
       <div class="date"><b>18.01</b><span>יום ב'</span></div>
       <div class="tl-body"><span class="who sand">הדפסה</span>
         <p>תחילת הדפסת תעודות וחלוקתן למחנכים/ות.</p></div>
     </li>
-    <li>
+    <li data-date="2027-01-21">
       <div class="date"><b>21.01</b><span>יום ה'</span></div>
       <div class="tl-body"><span class="who rose">חלוקה</span>
         <p>חלוקת תעודות.</p></div>
@@ -221,6 +268,13 @@
   <p class="hint">💡 לחיצה על צילום מסך מגדילה אותו.</p>
   <div class="start-note">בכל כניסה לקבוצת הלימוד יש לסמן את הכפתור <mark>מתחילת שנה</mark>.</div>
 
+  <div class="progress">
+    <span class="ptext" id="ptext">0 מתוך 9 שלבים</span>
+    <div class="ptrack" aria-hidden="true"><div class="pfill" id="pfill"></div></div>
+    <button class="reset" id="reset" type="button">איפוס לקבוצה הבאה ↺</button>
+  </div>
+  <p class="tickhint">סמנו כל שלב שסיימתם בלחיצה על המספר שלו. הדף זוכר את הסימון גם אם תסגרו אותו.</p>
+  <div class="celebrate" id="celebrate">🎉 כל השלבים הושלמו לקבוצה הזו! יש עוד קבוצות? לחצו על "איפוס לקבוצה הבאה".</div>
   <ol class="steps">
     <li>
       <p>יש לתת משקל לכל אחד מ<b>האירועים השוטפים הנכנסים לתעודה</b>. סך כל המשקלים צריך להגיע ל-100% בדיוק.</p>
@@ -285,10 +339,62 @@
 <div id="zoom" role="dialog" aria-label="צילום מסך מוגדל"><img alt=""></div>
 <footer>בהצלחה בכתיבת ההערכות!</footer>
 <script>
-(function(){var z=document.getElementById('zoom'),zi=z.querySelector('img');
-document.querySelectorAll('img.shot').forEach(function(i){i.addEventListener('click',function(){zi.src=i.src;zi.alt=i.alt;z.classList.add('on');});});
-z.addEventListener('click',function(){z.classList.remove('on');});
-document.addEventListener('keydown',function(e){if(e.key==='Escape')z.classList.remove('on');});})();
+(function(){
+  var store={get:function(k){try{return localStorage.getItem(k)}catch(e){return null}},
+             set:function(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+
+  /* countdown + timeline */
+  var stages=[{t:new Date('2027-01-12T23:59:59+02:00'),l:"⏳ עד נעילת המשוב",s:"יום ג' 12.01 בחצות"},
+              {t:new Date('2027-01-21T08:00:00+02:00'),l:"📬 עד חלוקת התעודות",s:"יום ה' 21.01"}];
+  function tick(){
+    var now=new Date(),st=null;
+    for(var i=0;i<stages.length;i++){if(now<stages[i].t){st=stages[i];break;}}
+    var box=document.getElementById('count');
+    if(!st){box.classList.add('done');document.getElementById('countLbl').innerHTML="✓ התעודות חולקו<small>תודה לכולם!</small>";['cD','cH','cM'].forEach(function(id){document.getElementById(id).textContent='0'});return;}
+    document.getElementById('countLbl').innerHTML=st.l+'<small>'+st.s+'</small>';
+    var ms=st.t-now,d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4);
+    document.getElementById('cD').textContent=d;document.getElementById('cH').textContent=h;document.getElementById('cM').textContent=m;
+  }
+  tick();setInterval(tick,30000);
+  var items=[].slice.call(document.querySelectorAll('.timeline li[data-date]'));
+  var today=new Date();today.setHours(0,0,0,0);
+  var cur=-1;
+  items.forEach(function(li,i){var d=new Date(li.dataset.date+'T00:00:00');if(d<=today)cur=i;});
+  items.forEach(function(li,i){
+    if(i<cur)li.classList.add('past');
+    var tag=null;
+    if(i===cur)tag='עכשיו';else if(cur===-1&&i===0)tag='השלב הבא';
+    if(tag){li.classList.add('now');var w=li.querySelector('.who');w.insertAdjacentHTML('afterend','<span class="nowtag">'+tag+'</span>');}
+  });
+
+  /* checklist */
+  var steps=[].slice.call(document.querySelectorAll('.steps>li')),KEY='haarachot-steps-v1';
+  var saved={};try{saved=JSON.parse(store.get(KEY)||'{}')}catch(e){}
+  function update(){
+    var n=steps.filter(function(li){return li.classList.contains('done')}).length;
+    document.getElementById('ptext').textContent=n+' מתוך '+steps.length+' שלבים';
+    document.getElementById('pfill').style.width=(n/steps.length*100)+'%';
+    document.getElementById('celebrate').classList.toggle('on',n===steps.length);
+    var o={};steps.forEach(function(li,i){if(li.classList.contains('done'))o[i]=1});store.set(KEY,JSON.stringify(o));
+  }
+  steps.forEach(function(li,i){
+    var b=document.createElement('button');b.type='button';b.className='tick';
+    function paint(){var d=li.classList.contains('done');b.textContent=d?'✓':(i+1);b.setAttribute('aria-pressed',d);b.setAttribute('aria-label','שלב '+(i+1)+(d?' הושלם':' – סמנו כשסיימתם'));}
+    if(saved[i])li.classList.add('done');
+    paint();
+    b.addEventListener('click',function(){li.classList.toggle('done');paint();update();});
+    li.insertBefore(b,li.firstChild);
+    li._paint=paint;
+  });
+  document.getElementById('reset').addEventListener('click',function(){steps.forEach(function(li){li.classList.remove('done');li._paint();});update();});
+  update();
+
+  /* zoom */
+  var z=document.getElementById('zoom'),zi=z.querySelector('img');
+  document.querySelectorAll('img.shot').forEach(function(i){i.addEventListener('click',function(){zi.src=i.src;zi.alt=i.alt;z.classList.add('on');});});
+  z.addEventListener('click',function(){z.classList.remove('on');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')z.classList.remove('on');});
+})();
 </script>
 </body>
 </html>
