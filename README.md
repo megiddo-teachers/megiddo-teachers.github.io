@@ -9,6 +9,7 @@
 | `megamot/` | https://megiddo-teachers.github.io/megamot/ |
 | `bagrut/` | https://megiddo-teachers.github.io/bagrut/ |
 | `haarachot/` | https://megiddo-teachers.github.io/haarachot/ |
+| (חיצוני, Netlify) תמ״ה | https://hilarious-pavlova-ddf15a.netlify.app/ |
 
 ## אתר חדש
 1. מעתיקים את `_template/` לתיקייה חדשה עם שם קצר באנגלית (למשל `hanukka-party/`).
